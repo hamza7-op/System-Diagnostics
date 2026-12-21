@@ -1,0 +1,27 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Temporary files
+*.tmp
+
+# Logs
+*.log
+logs/
+
+# Generated reports
+reports/
+
+# Temporary directory
+temp/
+
+# Personal files
+.ideas/
